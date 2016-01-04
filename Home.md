@@ -20,7 +20,7 @@ The database paired with a modified or different algorithm could be used to gene
 
 ### Nature of the Parser
 
-Wikipedia provides a large XML schema for the layout and content of all articles on their site. This schema provides dedicated XML tags for article titles, body content and others. The XML does not provide a dedicated tag for links within the article. Links are indicated in the format: [[article title]] and alternate forms that determine link and text displayed (e.i. [[self-governance|self-governed]] refers to the article titled “self-governance” but the link text within the article is “self-governed”)
+Wikipedia provides a large XML schema for the layout and content of all articles on their site. This schema provides dedicated XML tags for article titles, body content and others. The XML does not provide a dedicated tag for links within the article. Links are indicated in the format:``[[article title]]`` and alternate forms that determine link and text displayed (e.i.``[[self-governance|self-governed]]`` refers to the article titled “self-governance” but the link text within the article is “self-governed”)
 The parser creates a database using title and links that it gathers and associates from this XML dump. 
 
 ### Nature of the Database
@@ -49,3 +49,10 @@ We started out thinking that we could extend the binary tree from Assignment 15:
 
 ## Resources:
 
+- [mysql.connector](http://dev.mysql.com/downloads/connector/python/)
+- Sqlite3: included in Python by default.
+- CElementTree: included in python by default
+- MySQL
+- Sqlite3
+- Python
+- Wikipedia (This may be the only case in my academic career where I get to cite Wikipedia)
